@@ -1,0 +1,142 @@
+{
+  "venue": {
+    "kits": {
+      "sail": [
+        14,
+        18,
+        61
+      ],
+      "canoe": [
+        25,
+        28,
+        61
+      ]
+    },
+    "compatibility": {
+      "61": [
+        "sail",
+        "canoe"
+      ],
+      "62": [
+        "canoe"
+      ]
+    },
+    "loads": {
+      "recognition": 0,
+      "touch": 2,
+      "weighted": 8
+    },
+    "directionCodes": {
+      "1": "正向",
+      "2": "倒置"
+    },
+    "testBench": {
+      "window": [
+        45,
+        66
+      ],
+      "cycleSeconds": 14,
+      "resetSeconds": [
+        3,
+        5
+      ]
+    },
+    "packing": [
+      [
+        0,
+        "case-1",
+        14,
+        18,
+        61
+      ],
+      [
+        78,
+        "case-2",
+        25,
+        28,
+        62
+      ]
+    ]
+  },
+  "devices": [
+    {
+      "id": "mat",
+      "wire": "udp",
+      "channel": "joint",
+      "width": 6,
+      "writable": false,
+      "fields": "桌号, 事件, 榫片号, 槽号, 接触压值, 序次",
+      "idle": [
+        1,
+        1,
+        61,
+        4,
+        82,
+        1
+      ],
+      "clock": {
+        "offset": 65520,
+        "errorSeconds": 2
+      }
+    },
+    {
+      "id": "stand",
+      "wire": "http",
+      "channel": "joint",
+      "width": 6,
+      "writable": true,
+      "fields": "桌号, 榫片号, 相邻槽, 方向, 压值, 是否扣实",
+      "idle": [
+        2,
+        61,
+        4,
+        2,
+        31,
+        0
+      ],
+      "clock": {
+        "offset": 65529,
+        "errorSeconds": 3
+      }
+    },
+    {
+      "id": "loadbox",
+      "wire": "http",
+      "channel": "load",
+      "width": 6,
+      "writable": true,
+      "fields": "桌号, 施压克, 第一槽克, 第二槽克, 试重流水, 卸载位",
+      "idle": [
+        1,
+        800,
+        510,
+        290,
+        61,
+        0
+      ],
+      "clock": {
+        "offset": 2,
+        "errorSeconds": 2
+      }
+    },
+    {
+      "id": "case",
+      "wire": "http",
+      "channel": "packing",
+      "width": 5,
+      "writable": false,
+      "fields": "箱号, 实物号, 标记号, 出入方向, 箱签批次",
+      "idle": [
+        1,
+        61,
+        311,
+        -1,
+        7
+      ],
+      "clock": {
+        "offset": 11,
+        "errorSeconds": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "observations": [
+    {
+      "reference": 7,
+      "arrival": 8,
+      "device": "case",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "packing",
+      "tick": 18,
+      "values": [
+        1,
+        61,
+        311,
+        -1,
+        7
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 14,
+      "arrival": 15,
+      "device": "mat",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "joint",
+      "tick": 65534,
+      "values": [
+        1,
+        1,
+        61,
+        4,
+        82,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 20,
+      "arrival": 21,
+      "device": "loadbox",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "load",
+      "tick": 22,
+      "values": [
+        1,
+        800,
+        510,
+        290,
+        61,
+        0
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 26,
+      "arrival": 27,
+      "device": "stand",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "joint",
+      "tick": 19,
+      "values": [
+        2,
+        61,
+        4,
+        2,
+        31,
+        0
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 34,
+      "arrival": 36,
+      "device": "case",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "packing",
+      "tick": 45,
+      "values": [
+        1,
+        61,
+        316,
+        0,
+        7
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 42,
+      "arrival": 44,
+      "device": "loadbox",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "load",
+      "tick": 44,
+      "values": [
+        1,
+        0,
+        480,
+        235,
+        61,
+        0
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 51,
+      "arrival": 53,
+      "device": "mat",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "joint",
+      "tick": 35,
+      "values": [
+        1,
+        2,
+        61,
+        4,
+        40,
+        2
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 58,
+      "arrival": 60,
+      "device": "stand",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "joint",
+      "tick": 51,
+      "values": [
+        2,
+        61,
+        8,
+        1,
+        80,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 64,
+      "arrival": 64,
+      "device": "loadbox",
+      "boot": 1,
+      "sequence": 3,
+      "channel": "load",
+      "tick": 66,
+      "values": [
+        2,
+        800,
+        420,
+        380,
+        62,
+        0
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 78,
+      "arrival": 78,
+      "device": "case",
+      "boot": 1,
+      "sequence": 3,
+      "channel": "packing",
+      "tick": 89,
+      "values": [
+        2,
+        62,
+        322,
+        1,
+        8
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 14,
+      "arrival": 87,
+      "device": "mat",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "joint",
+      "tick": 65534,
+      "values": [
+        1,
+        1,
+        61,
+        4,
+        82,
+        1
+      ],
+      "gateway": "aux"
+    }
+  ],
+  "requests": [
+    {
+      "id": "sail-lesson",
+      "at": 12,
+      "kit": "sail",
+      "agreed": "weighted",
+      "partial": [
+        "recognition"
+      ],
+      "end": 83
+    },
+    {
+      "id": "canoe-lesson",
+      "at": 31,
+      "kit": "canoe",
+      "minimum": "touch",
+      "readyBy": 82
+    },
+    {
+      "id": "relabel-61",
+      "at": 33,
+      "from": 311,
+      "to": 316
+    },
+    {
+      "id": "station-b",
+      "at": 78,
+      "kit": "canoe",
+      "needsRecheck": true
+    }
+  ]
+}
